@@ -36,7 +36,7 @@ then make with
 Running 
 =======
 
-(this assumes you compiled the code sucessfully) 
+(this assumes you compiled the code successfully) 
 
 IMPORTANT: make sure there is no other caffe version in your python and 
 system paths and set up your environment with: 
@@ -72,7 +72,7 @@ caffe and the net are loaded only once.
 Training
 ========
 
-(this assumes you compiled the code sucessfully) 
+(this assumes you compiled the code successfully) 
 
 First you need to download and prepare the training data. For that go to the data folder: 
 
